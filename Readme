@@ -1,0 +1,75 @@
+<tr>
+    <td class="first-content">
+        <table width="100%" style="margin-top: 40px; background-color: #FFFFFF;">
+            <tr>
+                <td style="padding: 30px 16px 0;" class="first-content">
+                    <p style="font-size: 32px; font-weight: bold;">
+                        Pro works the way you do</p>
+                </td>
+            </tr>
+            <tr>
+                <td style="padding: 30px 16px 0;" class="first-content">
+                    Grammarly's AI is designed to enhance your thinking, not override it. You stay in the driver's
+                    seat—Pro just helps you
+                    get there faster
+                </td>
+            </tr>
+
+            <tr>
+                <td style="padding: 30px 16px 0;" class="first-content">
+                    <a href="#" style="vertical-align: middle;">
+
+                        <!-- Light Mode  -->
+                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790168387/radar-icon_g3kx4b.png"
+                            alt="radar icon" class="light-mode"
+                            style="max-width: 28px; width: 100%; margin-right: 12px;">
+
+                        <!-- Dark mode -->
+                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742478/Ai-writter-white_zkknkp.png"
+                            alt="radar icon" class="dark-mode" style="max-width: 28px; width: 100%;
+                            margin-right: 12px; display: none;">
+                    </a>
+                    <span style="color: #02736F; font-weight: bold;">AI Rewriter:</span> Learn to express complex ideas
+                    with clarity and precision
+                </td>
+            </tr>
+            <tr>
+
+                <td style="padding: 30px 16px 0;" class="first-content">
+                    <a href="#" style="vertical-align: middle;">
+
+                        <!-- Light Mode -->
+                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790168387/plagarims_yihmkk.png"
+                            alt="radar icon" style="max-width: 28px; width: 100%; margin-right: 12px;"
+                            class="light-mode">
+
+                        <!-- Dark Mode -->
+                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742506/checker_xrtgxj.png"
+                            alt="radar icon" style="max-width: 28px; width: 100%; margin-right: 12px; 
+                             display: none;" class="dark-mode">
+                    </a>
+                    <span style="color: #02736F; font-weight: bold;">Plagiarism Checker:</span>
+                    Develop original thinking with confidence.
+                    and precision
+                </td>
+            </tr>
+
+            <td style="padding: 30px 16px 0;" class="first-content">
+                <a href="#" style="vertical-align: middle;">
+                    <!-- Light Mode -->
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790168405/scan_bffhnq.png"
+                        alt="radar icon" class="light-mode" style="max-width: 28px; width: 100%; margin-right: 12px;">
+
+                    <!-- Dark Mode -->
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742478/Ai-detector_d0ggmy.png"
+                        alt="radar icon" style="max-width: 28px; width: 100%;
+                         margin-right: 12px; display: none;" class="dark-mode">
+                </a>
+                <span style="color: #02736F; font-weight: bold;">AI Detector:</span>
+                Confirm your writing sounds like you, not a chatbot.
+                and precision
+            </td>
+</tr>
+</table>
+</td>
+</tr>
