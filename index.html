@@ -10,8 +10,10 @@
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="supported-color-schemes">
-    <meta name="color-scheme" content="light dark">
+    <!-- <meta name="color-scheme" content="light dark"> -->
+    <meta name="color-scheme" content="light only">
     <meta name="supported-color-schemes">
+    <title>Promo! Promo!! Promo!!</title>
     <style type="text/css">
         #outlook a {
             padding: 0;
@@ -73,17 +75,23 @@
                 background-color: #1a1a2e !important;
             }
 
+            .upgrade-button {
+                background-color: #16213e !important;
+            }
+
             .first-content {
                 background-color: #16213e !important;
                 color: #b8b8b8 !important;
             }
 
             .light-mode {
-                display: none;
+                display: none !important;
+                border: none !important;
             }
 
             .dark-mode {
                 display: inline-block !important;
+                border: none !important;
             }
 
             .border {
@@ -200,7 +208,8 @@
                         <tr>
                             <td style="padding: 30px 16px 0;" class="first-content">
                                 <p style="font-size: 32px; font-weight: bold;">
-                                    Pro works the way you do</p>
+                                    Pro works the way you do
+                                </p>
                             </td>
                         </tr>
                         <tr>
@@ -269,9 +278,10 @@
             </tr>
             <!-- VML Button -->
             <tr>
-                <td style="padding: 24px 16px;">
-                    <table border="0" cellpadding="0" cellspacing="0" role="presentation"
+                <td class="upgrade-button" style="padding: 24px 16px;">
+                    <table class="upgrade-button" border="0" cellpadding="0" cellspacing="0" role="presentation"
                         style="border-collapse:separate;line-height:100%;">
+                        
                         <tr>
                             <td>
                                 <div>
@@ -290,62 +300,52 @@
         </tr>
 
         <tr>
-            <td class="first-content border" align="center" style="font-size: 0; 
-                padding: 46px 0; border-bottom: 1px solid #1c1c1c;   
-            ">
-                <a href="https://res.cloudinary.com">
-                    <!-- Light Mode -->
+            <td class="first-content border" align="center"
+                style="font-size: 0; padding: 46px 0; border-bottom: 1px solid #1c1c1c;">
+        
+                <!-- Facebook -->
+                <a href="https://facebook.com" style="text-decoration: none;">
                     <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790169221/facebook-fill_ownfwj.png"
-                        alt="facebook icon" style="max-width: 26px;
-            height: auto; width: 100%; padding-right: 20px;
-            " class="light-mode">
-
-                    <!--Dark Mode  -->
-                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742780/fb-white_hhkdjq.png"
-                        alt="facebook icon" style="max-width: 26px; height: auto; width: 100%; 
-            padding-right: 20px; display: none" class="dark-mode">
-
-                    <!-- Light Mode -->
-                    <a href="https://res.cloudinary.com">
-                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790169221/instagrma-fill_g28yps.png"
-                            alt="instagram icon" style="max-width: 26px;height: auto; width: 100%;padding-right: 20px;
-              " class="light-mode">
-
-                        <!-- Dark Mode -->
-                        <a href="https://res.cloudinary.com">
-                            <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742727/ig-white_ayqyeh.png"
-                                alt="instagram icon"
-                                style="max-width: 26px;height: auto; width: 100%;padding-right: 20px; display: none;"
-                                class="dark-mode">
-
-                            <!-- Light Mode -->
-                            <a href="https://res.cloudinary.com">
-                                <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790169221/linkedin-fill_vdbhud.png"
-                                    alt="linkedin icon" style="max-width: 26px;
-                padding-right: 20px; height: auto; width: 100%; 
-              " class="light-mode">
-
-                                <!-- Light Mode -->
-                                <a href="https://res.cloudinary.com">
-                                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742727/linkedin-white_ejyqi6.png"
-                                        alt="linkedin icon" style="max-width: 26px; padding-right: 20px; height: auto; 
-                width: 100%; display: none;" class="dark-mode">
-
-                                    <!-- Light Mode -->
-                                    <a href="https://res.cloudinary.com">
-                                        <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790169241/twitter-fill_pvar5c.png"
-                                            class="light-mode" alt="twitter icon" style="max-width: 26px;
-                height: auto; width: 100%;
-               ">
-
-                                        <!-- Dark Mode -->
-                                        <a href="https://res.cloudinary.com">
-                                            <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742756/x-white_aybwfy.png"
-                                                alt="twitter icon" class="dark-mode" style="max-width: 26px;
-        height: auto; width: 100%; display: none;">
-                                        </a>
+                        alt="Facebook" width="26" style="width: 26px; height: auto; padding-right: 20px; display: inline-block;"
+                        class="light-mode">
+        
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742780/fb-white_hhkdjq.png" alt="Facebook"
+                        width="26" style="width: 26px; height: auto; padding-right: 20px; display: none;" class="dark-mode">
+                </a>
+        
+                <!-- Instagram -->
+                <a href="https://instagram.com" style="text-decoration: none;">
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790169221/instagrma-fill_g28yps.png"
+                        alt="Instagram" width="26"
+                        style="width: 26px; height: auto; padding-right: 20px; display: inline-block;" class="light-mode">
+        
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742727/ig-white_ayqyeh.png" alt="Instagram"
+                        width="26" style="width: 26px; height: auto; padding-right: 20px; display: none;" class="dark-mode">
+                </a>
+        
+                <!-- LinkedIn -->
+                <a href="https://linkedin.com" style="text-decoration: none;">
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790169221/linkedin-fill_vdbhud.png"
+                        alt="LinkedIn" width="26" style="width: 26px; height: auto; padding-right: 20px; display: inline-block;"
+                        class="light-mode">
+        
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742727/linkedin-white_ejyqi6.png"
+                        alt="LinkedIn" width="26" style="width: 26px; height: auto; padding-right: 20px; display: none;"
+                        class="dark-mode">
+                </a>
+        
+                <!-- X / Twitter -->
+                <a href="https://x.com" style="text-decoration: none;">
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790169241/twitter-fill_pvar5c.png" alt="X"
+                        width="26" style="width: 26px; height: auto; display: inline-block;" class="light-mode">
+        
+                    <img src="https://res.cloudinary.com/qyksrgfe/image/upload/v1790742756/x-white_aybwfy.png" alt="X"
+                        width="26" style="width: 26px; height: auto; display: none;" class="dark-mode">
+                </a>
+        
             </td>
         </tr>
+
 
         <tr>
             <td style="padding: 40px 20px;" class="first-content">
@@ -354,17 +354,15 @@
                         <td align="center" class="footer">
                             <a href="#" class="footer" style="text-decoration: none;
                        color: #1c1c1c; text-transform: capitalize; 
-                       padding-right: 10px;  font-weight: 600;
-                       ">
-                                view web version.</a>
-                            <a href="#" class="footer" style="text-decoration: none;
+                       padding-right: 10px;
+                       ">view web version.</a>
+
+                        <a href="#" class="footer" style="text-decoration: none;
                        color: #1c1c1c; text-transform: capitalize;
-                        padding-right: 10px; font-weight: 600;
-                       ">email preference.</a>
-                            <a href="#" class="footer" style="text-decoration: none;
-                       color: #1c1c1c; text-transform: capitalize;
-                        font-weight: 600;
-                       ">.unsubscribe</a>
+                        padding-right: 10px;">email preference.</a>
+
+                     <a href="#" class="footer" style="text-decoration: none;
+                       color: #1c1c1c; text-transform: capitalize; padding: 10px 0";>.unsubscribe</a>
                         </td>
                     </tr>
 
